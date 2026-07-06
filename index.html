@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Industry Digital | Ayudamos a tu negocio a vender más en internet</title>
+  <meta name="description" content="Agencia de Marketing & Diseño Web enfocada en impulsar la presencia digital de tu negocio de forma rápida. Creación de páginas web, landing pages y estrategias digitales.">
+  <meta name="keywords" content="diseño web, marketing digital, landing page, páginas web, ventas online, SEO, redes sociales, La Rioja, Argentina">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Industry Digital | Impulsa tus ventas en internet">
+  <meta property="og:description" content="Agencia de Marketing & Diseño Web. Todo lo que tu negocio necesita en un solo sitio.">
+  <meta property="og:image" content="https://industrydigital.vercel.app/og-image.png">
+
+  <!-- Google Fonts (Outfit & Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Estilos CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="#" class="logo">
+        Industry <span class="logo-accent">Digital</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#beneficios" class="nav-link">Beneficios</a>
+        <a href="#proceso" class="nav-link">Cómo trabajamos</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contacto" class="btn btn-nav-cta">Quiero vender más</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero-section" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-badge">Agencia de Marketing & Diseño Web</span>
+        <h1 class="hero-title">
+          Ayudamos a tu negocio a <span class="gradient-text">vender más</span> en internet
+        </h1>
+        <p class="hero-subtitle">
+          Agencia de marketing y diseño web enfocada en impulsar la presencia digital de tu negocio de forma rápida.
+        </p>
+        <div class="hero-actions">
+          <a href="#contacto" class="btn btn-primary">Me interesa esto</a>
+          <a href="#servicios" class="btn btn-secondary">Ver servicios</a>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <div class="glass-card chart-card">
+          <div class="chart-header">
+            <span class="chart-title">Crecimiento en Ventas</span>
+            <span class="chart-percentage">+120%</span>
+          </div>
+          <!-- Line Chart SVG representation -->
+          <div class="chart-container">
+            <svg viewBox="0 0 500 250" class="neon-chart">
+              <defs>
+                <!-- Line glow filter -->
+                <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="6" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+                <!-- Gradient under the curve -->
+                <linearGradient id="chart-area-grad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="var(--color-primary)" stop-opacity="0.3"/>
+                  <stop offset="100%" stop-color="var(--color-primary)" stop-opacity="0.0"/>
+                </linearGradient>
+                <linearGradient id="line-grad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#00ff87" />
+                  <stop offset="100%" stop-color="#60efff" />
+                </linearGradient>
+              </defs>
+              
+              <!-- Grid lines -->
+              <line x1="50" y1="50" x2="450" y2="50" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+              <line x1="50" y1="100" x2="450" y2="100" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+              <line x1="50" y1="150" x2="450" y2="150" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+              <line x1="50" y1="200" x2="450" y2="200" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+              
+              <!-- Area under the curve -->
+              <path d="M 50 200 C 150 180, 200 120, 300 90 C 380 66, 400 45, 450 40 L 450 200 Z" fill="url(#chart-area-grad)" />
+              
+              <!-- Glow Line -->
+              <path d="M 50 200 C 150 180, 200 120, 300 90 C 380 66, 400 45, 450 40" 
+                    fill="none" 
+                    stroke="url(#line-grad)" 
+                    stroke-width="4" 
+                    filter="url(#glow)"
+                    class="animated-path" />
+              
+              <!-- Data dots -->
+              <circle cx="50" cy="200" r="5" fill="#00ff87" />
+              <circle cx="150" cy="180" r="5" fill="#00ff87" />
+              <circle cx="300" cy="90" r="5" fill="#60efff" />
+              <circle cx="450" cy="40" r="5" fill="#60efff" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="services-section" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">SERVICIOS</span>
+        <h2 class="section-title">Todo lo que tu negocio necesita en un solo sitio</h2>
+        <p class="section-subtitle">
+          Diseñamos estrategias y plataformas para que solo te preocupes por vender.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service Card 1 -->
+        <div class="service-card reveal">
+          <div class="service-icon icon-green">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          </div>
+          <h3>Web & Presencia Online</h3>
+          <ul class="service-list">
+            <li>
+              <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Páginas web atractivas
+            </li>
+            <li>
+              <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Landing pages persuasivas
+            </li>
+            <li>
+              <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Optimización SEO básica
+            </li>
+          </ul>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="service-card reveal">
+          <div class="service-icon icon-purple">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </div>
+          <h3>Redes & Contenido</h3>
+          <ul class="service-list">
+            <li>
+              <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Perfiles optimizados
+            </li>
+            <li>
+              <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Creación de contenido
+            </li>
+            <li>
+              <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Estrategias de alcance
+            </li>
+          </ul>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="service-card reveal">
+          <div class="service-icon icon-cyan">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"></path><rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect></svg>
+          </div>
+          <h3>Diseño & Video</h3>
+          <ul class="service-list">
+            <li>
+              <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Identidad de marca
+            </li>
+            <li>
+              <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Diseño publicitario
+            </li>
+            <li>
+              <svg class="check-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Edición de videos
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= BENEFITS ================= -->
+  <section class="benefits-section" id="beneficios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">BENEFICIOS</span>
+        <h2 class="section-title">Un trabajo que se nota en tus ventas</h2>
+      </div>
+
+      <div class="benefits-grid">
+        <!-- Benefit Item 1 -->
+        <div class="benefit-card reveal">
+          <div class="benefit-number num-green">01</div>
+          <h3>Más visibilidad</h3>
+          <p>Tu negocio aparecerá en las plataformas más transitadas como Google, Facebook e Instagram.</p>
+        </div>
+
+        <!-- Benefit Item 2 -->
+        <div class="benefit-card reveal">
+          <div class="benefit-number num-purple">02</div>
+          <h3>Clientes reales</h3>
+          <p>Llegamos a personas interesadas en lo que vendes, incrementando tus ventas reales.</p>
+        </div>
+
+        <!-- Benefit Item 3 -->
+        <div class="benefit-card reveal">
+          <div class="benefit-number num-cyan">03</div>
+          <h3>Más ventas</h3>
+          <p>El aumento de visitas se traducirá en clientes recurrentes y facturación mensual constante.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section class="process-section" id="proceso">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CÓMO TRABAJAMOS</span>
+        <h2 class="section-title">Un proceso simple, en 3 pasos</h2>
+      </div>
+
+      <div class="process-steps">
+        <div class="step-line"></div>
+        
+        <!-- Step 1 -->
+        <div class="step-card reveal">
+          <div class="step-circle">1</div>
+          <h3>Diagnóstico</h3>
+          <p>Analizamos tu negocio y definimos qué es lo que necesitas para vender más online.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card reveal">
+          <div class="step-circle">2</div>
+          <h3>Estrategia y Diseño</h3>
+          <p>Creamos la estrategia y diseñamos las soluciones a medida de tu marca.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card reveal">
+          <div class="step-circle">3</div>
+          <h3>Lanzamiento y Crecimiento</h3>
+          <p>Lanzamos el proyecto y monitoreamos su evolución para garantizar resultados.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT / CTA ================= -->
+  <section class="contact-section" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CONTACTO</span>
+        <h2 class="section-title">Empecemos a vender más juntos</h2>
+        <p class="section-subtitle">Escribinos por WhatsApp o dejanos tu consulta y te responderemos a la brevedad.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left Column: WhatsApp CTA -->
+        <div class="contact-info-card reveal">
+          <h3>Hablemos por WhatsApp</h3>
+          <p>La forma más rápida de comunicarte con nosotros para iniciar tu proyecto.</p>
+          
+          <a href="https://wa.me/5493804000000?text=Hola%20Industry%20Digital,%20quiero%20más%20información%20sobre%20sus%20servicios" target="_blank" class="btn btn-whatsapp">
+            <svg class="whatsapp-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Iniciar chat
+          </a>
+          
+          <div class="contact-details">
+            <div class="detail-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>info@industrydigital.com</span>
+            </div>
+            <div class="detail-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>@industrydigital_</span>
+            </div>
+            <div class="detail-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>La Rioja, Capital - Servicios a todo el país</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Form -->
+        <div class="contact-form-card reveal">
+          <h3>Dejanos tu consulta</h3>
+          <p>Completá el formulario y te contactaremos para armar tu propuesta.</p>
+          
+          <form id="contact-form" class="contact-form">
+            <div class="form-group">
+              <label for="name">Nombre completo</label>
+              <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="phone">Teléfono</label>
+              <input type="text" id="phone" name="phone" placeholder="Ej: +54 9 380 4123456" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">¿En qué podemos ayudarte?</label>
+              <textarea id="message" name="message" rows="4" placeholder="Contanos sobre tu negocio o proyecto..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-submit">
+              Enviar por WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <a href="#" class="logo">
+          Industry <span class="logo-accent">Digital</span>
+        </a>
+        <p class="copyright">&copy; 2026 Industry Digital. Todos los derechos reservados.</p>
+      </div>
+      
+      <div class="footer-links">
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+        <a href="https://wa.me/5493804000000" target="_blank">WhatsApp</a>
+        <a href="mailto:info@industrydigital.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Floating Button -->
+  <a href="https://wa.me/5493804000000" class="whatsapp-floating" target="_blank" aria-label="Chat en WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Script JS -->
+  <script src="script.js"></script>
+</body>
+</html>
